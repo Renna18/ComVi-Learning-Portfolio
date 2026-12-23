@@ -7,21 +7,23 @@ Welcome to my Computer Vision Learning Portfolio! This repository showcases my l
 
 I am Renna M. Israel, a Bachelor of Science in Computer Science student interested in computer vision, image processing, and machine learning.
 
-This portfolio documents my learning progress through practical activities involving image processing, neural networks, object annotation, dataset preparation, and gesture recognition.
-
 ## Projects and Laboratory Activities
 
-### Laboratory Activity 1: Coin Detection and Edge Detection
+### Laboratory Activity 1: Coin Detection
 
-An image-processing activity using Python and OpenCV to apply grayscale conversion, smoothing, sharpening, and edge-detection techniques to Philippine coin images.
+An image-processing activity using Python and OpenCV to apply grayscale conversion, filtering, sharpening, and edge detection to Philippine coin images.
 
 **Technologies:** Python, OpenCV, NumPy, Matplotlib
 
+[View Repository](https://github.com/Renna18/laboratory-activity-1-coin-detection)
+
 ### Laboratory Activity 2: Neural Network Image Recognition
 
-An image-classification experiment using a dense neural network to classify butterfly species and compare model performance across different image resolutions.
+An image-classification experiment using a simple dense neural network to classify butterfly species. The activity compares model performance at different image resolutions.
 
 **Technologies:** Python, TensorFlow/Keras, NumPy, scikit-learn
+
+[View Repository](https://github.com/Renna18/laboratory-activity-2-neural-network-image-recognition)
 
 ### Midterm Project: Gesture Control
 
@@ -29,17 +31,23 @@ A hand-gesture recognition project using a fine-tuned YOLO11n model. Five static
 
 **Technologies:** Python, Ultralytics YOLO, PyTorch, ONNX Runtime, OpenCV
 
+[View Repository](https://github.com/Renna18/gesture-control)
+
 ### Laboratory Activity 4: Bounding Box Annotation Using Python
 
 An object-annotation activity using Python and OpenCV. A bounding box and class label are drawn around a car in an image.
 
 **Technologies:** Python, OpenCV, Matplotlib, Google Colab
 
+[View Project](./Laboratory-Activity-4-Bounding-Box/)
+
 ### Laboratory Activity 5: Build Your First Object Detection Dataset
 
 An object-detection dataset preparation activity using Roboflow. The dataset contains five object classes: bottle, camera, cup, phone, and wire. Images are annotated using bounding boxes and exported in YOLO format.
 
 **Technologies:** Roboflow, YOLO, Python, OpenCV
+
+[View Project](./Laboratory-Activity-5-Object-Detection-Dataset/)
 
 ## Technologies and Tools
 
