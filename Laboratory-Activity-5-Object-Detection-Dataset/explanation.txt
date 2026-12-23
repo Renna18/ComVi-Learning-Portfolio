@@ -1,0 +1,15 @@
+Laboratory Activity 5: Build Your First Object Detection Dataset
+Name: Renna M. Israel
+Program, Year & Section: BSCS 4A
+
+Annotation Process Explanation
+
+I built an object detection dataset with 5 classes: bottle, camera, cup, phone, and wire. The final dataset has [54] images with different backgrounds, lighting conditions, and object orientations. Some images contain more than one object, so the dataset has [number] bounding boxes in total.
+
+I uploaded the images to Roboflow and created an Object Detection project. I used Auto Label to create the first bounding boxes, then reviewed the results in the annotation editor. I used the same class names for every image to keep the labels consistent. I exported the dataset in YOLOv8 (YOLO) format. The export has train (38 images), valid (11 images), and test (5 images) folders, and each image has a matching .txt label file. Preprocessing was auto-orient and resize to 512x512, and no augmentation was applied.
+
+The class IDs follow data.yaml: 0 = bottle, 1 = camera, 2 = cup, 3 = phone, 4 = wire.
+
+To validate the export, I inspected 5 label files. Each line follows the format class_id x_center y_center width height, with values between 0 and 1. I checked that the class IDs matched data.yaml and that the number of lines matched the number of boxes drawn on each image. I also used Python and OpenCV to draw the boxes back onto the images to check their placement. The results are in the 2_annotated_images folder (inspection_1.png to inspection_5.png).
+
+During the first inspection, I found that Auto Label made mistakes in some images. In IMG_4062, several “bottle” boxes were on small items that were not bottles, and in one shelf image the bottle boxes overlapped each other. I removed these two images from the dataset. [Optional: In IMG_4060, the camera and phone boxes were loose, so I adjusted them to fit each object.] [Optional: In IMG_4056, I reviewed the camera boxes and removed or corrected the ones that were not tight.] I then created a new version, exported it again, and inspected the new labels. The final export has no incorrect boxes in the images I inspected.
