@@ -49,6 +49,14 @@ An object-detection dataset preparation activity using Roboflow. The dataset con
 
 [View Project](./Laboratory-Activity-5-Object-Detection-Dataset/)
 
+### Final Project: SnorlaxTheDog – Gesture Control
+
+**Description:** A computer vision-based gesture recognition and autonomous 4WD robot project that uses hand gesture detection to control robot movements.
+
+**Technologies Used:** Python, YOLO11n, OpenCV, ONNX Runtime, Arduino, and Roboflow/HaGRID dataset.
+
+**Repository:** [View Final Project](https://github.com/Renna18/CSEC5-CV-MTP-Snorlax-Na-Dog-Gesture-Control)
+
 ## Technologies and Tools
 
 - Python
