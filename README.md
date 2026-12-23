@@ -15,7 +15,7 @@ An image-processing activity using Python and OpenCV to apply grayscale conversi
 
 **Technologies:** Python, OpenCV, NumPy, Matplotlib
 
-[View Repository](https://github.com/Renna18/laboratory-activity-1-coin-detection)
+[View Project](https://github.com/Renna18/laboratory-activity-1-coin-detection)
 
 ### Laboratory Activity 2: Neural Network Image Recognition
 
@@ -23,7 +23,7 @@ An image-classification experiment using a simple dense neural network to classi
 
 **Technologies:** Python, TensorFlow/Keras, NumPy, scikit-learn
 
-[View Repository](https://github.com/Renna18/laboratory-activity-2-neural-network-image-recognition)
+[View Project](https://github.com/Renna18/laboratory-activity-2-neural-network-image-recognition)
 
 ### Midterm Project: Gesture Control
 
@@ -31,7 +31,7 @@ A hand-gesture recognition project using a fine-tuned YOLO11n model. Five static
 
 **Technologies:** Python, Ultralytics YOLO, PyTorch, ONNX Runtime, OpenCV
 
-[View Repository](https://github.com/Renna18/gesture-control)
+[View Project](https://github.com/Renna18/gesture-control)
 
 ### Laboratory Activity 4: Bounding Box Annotation Using Python
 
