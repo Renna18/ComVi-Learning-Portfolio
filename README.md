@@ -1,25 +1,27 @@
 
 # Computer Vision Learning Portfolio
 
-Welcome to my Computer Vision Learning Portfolio! This repository contains my laboratory activities and project outputs for the Computer Vision course.
+Welcome to my Computer Vision Learning Portfolio! This repository showcases my laboratory activities, experiments, and projects for the Computer Vision course.
 
-## Projects
+## About Me
 
-### Laboratory Activity 1: Coin Detection
+I am Renna M. Israel, a Bachelor of Science in Computer Science student interested in computer vision, image processing, and machine learning.
 
-An image-processing activity using Python and OpenCV to apply grayscale conversion, filtering, sharpening, and edge detection to Philippine coin images.
+This portfolio documents my learning progress through practical activities involving image processing, neural networks, object annotation, dataset preparation, and gesture recognition.
+
+## Projects and Laboratory Activities
+
+### Laboratory Activity 1: Coin Detection and Edge Detection
+
+An image-processing activity using Python and OpenCV to apply grayscale conversion, smoothing, sharpening, and edge-detection techniques to Philippine coin images.
 
 **Technologies:** Python, OpenCV, NumPy, Matplotlib
 
-[View Repository](https://github.com/Renna18/laboratory-activity-1-coin-detection)
-
 ### Laboratory Activity 2: Neural Network Image Recognition
 
-An image-classification experiment using a simple dense neural network to classify butterfly species. The activity compares model performance at different image resolutions.
+An image-classification experiment using a dense neural network to classify butterfly species and compare model performance across different image resolutions.
 
 **Technologies:** Python, TensorFlow/Keras, NumPy, scikit-learn
-
-[View Repository](https://github.com/Renna18/laboratory-activity-2-neural-network-image-recognition)
 
 ### Midterm Project: Gesture Control
 
@@ -27,9 +29,19 @@ A hand-gesture recognition project using a fine-tuned YOLO11n model. Five static
 
 **Technologies:** Python, Ultralytics YOLO, PyTorch, ONNX Runtime, OpenCV
 
-[View Repository](https://github.com/Renna18/gesture-control)
+### Laboratory Activity 4: Bounding Box Annotation Using Python
 
-## Technologies Used
+An object-annotation activity using Python and OpenCV. A bounding box and class label are drawn around a car in an image.
+
+**Technologies:** Python, OpenCV, Matplotlib, Google Colab
+
+### Laboratory Activity 5: Build Your First Object Detection Dataset
+
+An object-detection dataset preparation activity using Roboflow. The dataset contains five object classes: bottle, camera, cup, phone, and wire. Images are annotated using bounding boxes and exported in YOLO format.
+
+**Technologies:** Roboflow, YOLO, Python, OpenCV
+
+## Technologies and Tools
 
 - Python
 - OpenCV
@@ -40,18 +52,28 @@ A hand-gesture recognition project using a fine-tuned YOLO11n model. Five static
 - Ultralytics YOLO
 - PyTorch
 - ONNX Runtime
+- Roboflow
 - Google Colab
 - Jupyter Notebook
 
 ## Learning Objectives
 
 - Apply image-processing techniques.
-- Understand edge detection and image filtering.
+- Understand image filtering, sharpening, and edge detection.
+- Perform object annotation using bounding boxes.
+- Prepare and validate object-detection datasets.
 - Explore neural network training and image classification.
-- Evaluate model performance using appropriate metrics.
+- Evaluate computer vision models using appropriate metrics.
 - Develop practical computer vision projects.
 
 ## Course Information
 
 - **Course:** Computer Vision
 - **Program:** Bachelor of Science in Computer Science
+- **Section:** BSCS 4A
+
+## Author
+
+**Renna M. Israel**
+
+GitHub: [@Renna18](https://github.com/Renna18)
